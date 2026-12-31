@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(max-width: 600px)" srcset="assets/hero-m.svg"><img src="assets/hero.svg" alt="Hamed Al-Fahad, Laravel developer and AI builder" width="100%"></picture>
+<picture><source media="(max-width: 1100px)" srcset="assets/hero-m.svg"><img src="assets/hero.svg" alt="Hamed Al-Fahad, Laravel developer and AI builder" width="100%"></picture>
 
 <a href="#about"><img src="assets/nav-about.svg" alt="About" width="112"></a>
 <a href="#journey"><img src="assets/nav-journey.svg" alt="Journey" width="112"></a>
@@ -10,54 +10,54 @@
 <a href="#courses"><img src="assets/nav-courses.svg" alt="Courses" width="112"></a>
 <a href="#contact"><img src="assets/nav-contact.svg" alt="Contact" width="112"></a>
 
-<picture><source media="(max-width: 600px)" srcset="assets/stats-m.svg"><img src="assets/stats.svg" alt="20+ years of experience, 20+ enterprise systems, 20+ websites, 5 published papers" width="100%"></picture>
+<picture><source media="(max-width: 1100px)" srcset="assets/stats-m.svg"><img src="assets/stats.svg" alt="20+ years of experience, 20+ enterprise systems, 20+ websites, 5 published papers" width="100%"></picture>
 
-<picture><source media="(max-width: 600px)" srcset="assets/f-laravel-m.svg"><img src="assets/f-laravel-m.svg" alt="Laravel development: Where most of my systems live: modular applications, multi-tenant SaaS, REST APIs, tests and CI." width="330"></picture>
-<picture><source media="(max-width: 600px)" srcset="assets/f-ai-m.svg"><img src="assets/f-ai-m.svg" alt="AI development: Agents and bots inside production systems: LLM API integration, prompt engineering and governance." width="330"></picture>
+<picture><source media="(max-width: 1100px)" srcset="assets/f-laravel-m.svg"><img src="assets/f-laravel-m.svg" alt="Laravel development: Where most of my systems live: modular applications, multi-tenant SaaS, REST APIs, tests and CI." width="330"></picture>
+<picture><source media="(max-width: 1100px)" srcset="assets/f-ai-m.svg"><img src="assets/f-ai-m.svg" alt="AI development: Agents and bots inside production systems: LLM API integration, prompt engineering and governance." width="330"></picture>
 
 </div>
 
 <a id="about"></a>
-<picture><source media="(max-width: 600px)" srcset="assets/h-about-m.svg"><img src="assets/h-about.svg" alt="About" width="100%"></picture>
+<picture><source media="(max-width: 1100px)" srcset="assets/h-about-m.svg"><img src="assets/h-about.svg" alt="About" width="100%"></picture>
 
-<picture><source media="(max-width: 600px)" srcset="assets/about-m.svg"><img src="assets/about.svg" alt="Lead developer focused on custom AI agents, LLM integration and prompt engineering, on Laravel, PHP and Node.js" width="100%"></picture>
+<picture><source media="(max-width: 1100px)" srcset="assets/about-m.svg"><img src="assets/about.svg" alt="Lead developer focused on custom AI agents, LLM integration and prompt engineering, on Laravel, PHP and Node.js" width="100%"></picture>
 
 <a id="journey"></a>
-<picture><source media="(max-width: 600px)" srcset="assets/h-journey-m.svg"><img src="assets/h-journey.svg" alt="Journey" width="100%"></picture>
+<picture><source media="(max-width: 1100px)" srcset="assets/h-journey-m.svg"><img src="assets/h-journey.svg" alt="Journey" width="100%"></picture>
 
-<picture><source media="(max-width: 600px)" srcset="assets/journey-m.svg"><img src="assets/journey.svg" alt="Experience from 2003 to today: Blue Rose, Web Maker, Integrated Marketing, Global Company for Education and Training, King Abdulaziz University" width="100%"></picture>
+<picture><source media="(max-width: 1100px)" srcset="assets/journey-m.svg"><img src="assets/journey.svg" alt="Experience from 2003 to today: Blue Rose, Web Maker, Integrated Marketing, Global Company for Education and Training, King Abdulaziz University" width="100%"></picture>
 
 <a id="work"></a>
-<picture><source media="(max-width: 600px)" srcset="assets/h-work-m.svg"><img src="assets/h-work.svg" alt="Selected work" width="100%"></picture>
+<picture><source media="(max-width: 1100px)" srcset="assets/h-work-m.svg"><img src="assets/h-work.svg" alt="Selected work" width="100%"></picture>
 
 <div align="center">
-<picture><source media="(max-width: 600px)" srcset="assets/w-obour-m.svg"><img src="assets/w-obour-m.svg" alt="Obour: Academic project platform. One place for graduation, innovation and investment projects: university structure and courses, PMP-based project tracking, portals for academics and investors, and an AI project assistant." width="330"></picture>
-<picture><source media="(max-width: 600px)" srcset="assets/w-socialops-m.svg"><img src="assets/w-socialops-m.svg" alt="SocialOps: Multi-agent AI system. A marketing team made of AI agents. They write content, create images and reels, and schedule publishing through a task queue." width="330"></picture>
-<picture><source media="(max-width: 600px)" srcset="assets/w-training-m.svg"><img src="assets/w-training-m.svg" alt="Unified Training Platform: Multi-tenant SaaS for training. Runs a university's training cycle: cohorts, certificates, training-gap surveys and evaluation, for online, self-paced and in-person courses." width="330"></picture>
-<picture><source media="(max-width: 600px)" srcset="assets/w-crm-m.svg"><img src="assets/w-crm-m.svg" alt="University CRM: CRM and support desk. A single channel between every college and center and the people they serve: support tickets, custom forms, a knowledge base and a chatbot." width="330"></picture>
-<picture><source media="(max-width: 600px)" srcset="assets/w-kau-m.svg"><img src="assets/w-kau-m.svg" alt="University operations: Institutional systems. Systems behind daily academic work: summer training, graduation projects, regional exams, technical support and a WhatsApp bot." width="330"></picture>
-<picture><source media="(max-width: 600px)" srcset="assets/w-erp-m.svg"><img src="assets/w-erp-m.svg" alt="Group ERP: Enterprise resource planning. An integrated system for a group of companies: accounting, administration, training, human resources, supply and sales." width="330"></picture>
+<picture><source media="(max-width: 1100px)" srcset="assets/w-obour-m.svg"><img src="assets/w-obour-m.svg" alt="Obour: Academic project platform. One place for graduation, innovation and investment projects: university structure and courses, PMP-based project tracking, portals for academics and investors, and an AI project assistant." width="330"></picture>
+<picture><source media="(max-width: 1100px)" srcset="assets/w-socialops-m.svg"><img src="assets/w-socialops-m.svg" alt="SocialOps: Multi-agent AI system. A marketing team made of AI agents. They write content, create images and reels, and schedule publishing through a task queue." width="330"></picture>
+<picture><source media="(max-width: 1100px)" srcset="assets/w-training-m.svg"><img src="assets/w-training-m.svg" alt="Unified Training Platform: Multi-tenant SaaS for training. Runs a university's training cycle: cohorts, certificates, training-gap surveys and evaluation, for online, self-paced and in-person courses." width="330"></picture>
+<picture><source media="(max-width: 1100px)" srcset="assets/w-crm-m.svg"><img src="assets/w-crm-m.svg" alt="University CRM: CRM and support desk. A single channel between every college and center and the people they serve: support tickets, custom forms, a knowledge base and a chatbot." width="330"></picture>
+<picture><source media="(max-width: 1100px)" srcset="assets/w-kau-m.svg"><img src="assets/w-kau-m.svg" alt="University operations: Institutional systems. Systems behind daily academic work: summer training, graduation projects, regional exams, technical support and a WhatsApp bot." width="330"></picture>
+<picture><source media="(max-width: 1100px)" srcset="assets/w-erp-m.svg"><img src="assets/w-erp-m.svg" alt="Group ERP: Enterprise resource planning. An integrated system for a group of companies: accounting, administration, training, human resources, supply and sales." width="330"></picture>
 </div>
 
 <a id="skills"></a>
-<picture><source media="(max-width: 600px)" srcset="assets/h-skills-m.svg"><img src="assets/h-skills.svg" alt="Skills" width="100%"></picture>
+<picture><source media="(max-width: 1100px)" srcset="assets/h-skills-m.svg"><img src="assets/h-skills.svg" alt="Skills" width="100%"></picture>
 
-<picture><source media="(max-width: 600px)" srcset="assets/sk-ai-m.svg"><img src="assets/sk-ai.svg" alt="Prompt engineering, LLM API integration, custom AI agents, NLP smart bots, AI governance" width="100%"></picture>
+<picture><source media="(max-width: 1100px)" srcset="assets/sk-ai-m.svg"><img src="assets/sk-ai.svg" alt="Prompt engineering, LLM API integration, custom AI agents, NLP smart bots, AI governance" width="100%"></picture>
 
 <div align="center">
 
-<picture><source media="(max-width: 600px)" srcset="assets/tools-backend-m.svg"><img src="assets/tools-backend.svg" alt="Backend: Laravel, PHP, CodeIgniter, Node.js, REST APIs, AJAX" width="100%"></picture>
+<picture><source media="(max-width: 1100px)" srcset="assets/tools-backend-m.svg"><img src="assets/tools-backend.svg" alt="Backend: Laravel, PHP, CodeIgniter, Node.js, REST APIs, AJAX" width="100%"></picture>
 
-<picture><source media="(max-width: 600px)" srcset="assets/tools-interface-m.svg"><img src="assets/tools-interface.svg" alt="Interface: HTML5, CSS3, Tailwind CSS, Bootstrap, jQuery" width="100%"></picture>
+<picture><source media="(max-width: 1100px)" srcset="assets/tools-interface-m.svg"><img src="assets/tools-interface.svg" alt="Interface: HTML5, CSS3, Tailwind CSS, Bootstrap, jQuery" width="100%"></picture>
 
-<picture><source media="(max-width: 600px)" srcset="assets/tools-data-m.svg"><img src="assets/tools-data.svg" alt="Data and delivery: MySQL, SQL Server, PHPUnit, PHPStan, GitHub Actions, Apache" width="100%"></picture>
+<picture><source media="(max-width: 1100px)" srcset="assets/tools-data-m.svg"><img src="assets/tools-data.svg" alt="Data and delivery: MySQL, SQL Server, PHPUnit, PHPStan, GitHub Actions, Apache" width="100%"></picture>
 
 </div>
 
-<picture><source media="(max-width: 600px)" srcset="assets/sk-practice-m.svg"><img src="assets/sk-practice.svg" alt="Systems analysis, Volere requirements, project management, cybersecurity" width="100%"></picture>
+<picture><source media="(max-width: 1100px)" srcset="assets/sk-practice-m.svg"><img src="assets/sk-practice.svg" alt="Systems analysis, Volere requirements, project management, cybersecurity" width="100%"></picture>
 
 <a id="research"></a>
-<picture><source media="(max-width: 600px)" srcset="assets/h-research-m.svg"><img src="assets/h-research.svg" alt="Published research" width="100%"></picture>
+<picture><source media="(max-width: 1100px)" srcset="assets/h-research-m.svg"><img src="assets/h-research.svg" alt="Published research" width="100%"></picture>
 
 | Paper | Journal | Date |
 | :--- | :--- | :--- |
@@ -68,7 +68,7 @@
 | Enhancing information ethics in the digital age: a case study of King Abdulaziz University | AASRC 9 | Jun 2024 |
 
 <a id="courses"></a>
-<picture><source media="(max-width: 600px)" srcset="assets/h-courses-m.svg"><img src="assets/h-courses.svg" alt="Courses and recognition" width="100%"></picture>
+<picture><source media="(max-width: 1100px)" srcset="assets/h-courses-m.svg"><img src="assets/h-courses.svg" alt="Courses and recognition" width="100%"></picture>
 
 | Course | Provider | Date |
 | :--- | :--- | :--- |
@@ -95,7 +95,7 @@
 | Recognition by the regional exams committee, every semester for 7 years | 2017 |
 
 <a id="contact"></a>
-<picture><source media="(max-width: 600px)" srcset="assets/h-contact-m.svg"><img src="assets/h-contact.svg" alt="Contact" width="100%"></picture>
+<picture><source media="(max-width: 1100px)" srcset="assets/h-contact-m.svg"><img src="assets/h-contact.svg" alt="Contact" width="100%"></picture>
 
 <div align="center">
 
