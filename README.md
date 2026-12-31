@@ -12,8 +12,8 @@
 
 <picture><source media="(max-width: 600px)" srcset="assets/stats-m.svg"><img src="assets/stats.svg" alt="20+ years of experience, 20+ enterprise systems, 20+ websites, 5 published papers" width="100%"></picture>
 
-<picture><source media="(max-width: 600px)" srcset="assets/f-laravel-m.svg"><img src="assets/f-laravel.svg" alt="Laravel development: Where most of my systems live: modular applications, multi-tenant SaaS, REST APIs, tests and CI." width="440"></picture>
-<picture><source media="(max-width: 600px)" srcset="assets/f-ai-m.svg"><img src="assets/f-ai.svg" alt="AI development: Agents and bots inside production systems: LLM API integration, prompt engineering and governance." width="440"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/f-laravel-m.svg"><img src="assets/f-laravel-m.svg" alt="Laravel development: Where most of my systems live: modular applications, multi-tenant SaaS, REST APIs, tests and CI." width="330"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/f-ai-m.svg"><img src="assets/f-ai-m.svg" alt="AI development: Agents and bots inside production systems: LLM API integration, prompt engineering and governance." width="330"></picture>
 
 </div>
 
@@ -31,12 +31,12 @@
 <picture><source media="(max-width: 600px)" srcset="assets/h-work-m.svg"><img src="assets/h-work.svg" alt="Selected work" width="100%"></picture>
 
 <div align="center">
-<picture><source media="(max-width: 600px)" srcset="assets/w-obour-m.svg"><img src="assets/w-obour.svg" alt="Obour: Academic project platform. One place for graduation, innovation and investment projects: university structure and courses, PMP-based project tracking, portals for academics and investors, and an AI project assistant." width="440"></picture>
-<picture><source media="(max-width: 600px)" srcset="assets/w-socialops-m.svg"><img src="assets/w-socialops.svg" alt="SocialOps: Multi-agent AI system. A marketing team made of AI agents. They write content, create images and reels, and schedule publishing through a task queue." width="440"></picture>
-<picture><source media="(max-width: 600px)" srcset="assets/w-training-m.svg"><img src="assets/w-training.svg" alt="Unified Training Platform: Multi-tenant SaaS for training. Runs a university's training cycle: cohorts, certificates, training-gap surveys and evaluation, for online, self-paced and in-person courses." width="440"></picture>
-<picture><source media="(max-width: 600px)" srcset="assets/w-crm-m.svg"><img src="assets/w-crm.svg" alt="University CRM: CRM and support desk. A single channel between every college and center and the people they serve: support tickets, custom forms, a knowledge base and a chatbot." width="440"></picture>
-<picture><source media="(max-width: 600px)" srcset="assets/w-kau-m.svg"><img src="assets/w-kau.svg" alt="University operations: Institutional systems. Systems behind daily academic work: summer training, graduation projects, regional exams, technical support and a WhatsApp bot." width="440"></picture>
-<picture><source media="(max-width: 600px)" srcset="assets/w-erp-m.svg"><img src="assets/w-erp.svg" alt="Group ERP: Enterprise resource planning. An integrated system for a group of companies: accounting, administration, training, human resources, supply and sales." width="440"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/w-obour-m.svg"><img src="assets/w-obour-m.svg" alt="Obour: Academic project platform. One place for graduation, innovation and investment projects: university structure and courses, PMP-based project tracking, portals for academics and investors, and an AI project assistant." width="330"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/w-socialops-m.svg"><img src="assets/w-socialops-m.svg" alt="SocialOps: Multi-agent AI system. A marketing team made of AI agents. They write content, create images and reels, and schedule publishing through a task queue." width="330"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/w-training-m.svg"><img src="assets/w-training-m.svg" alt="Unified Training Platform: Multi-tenant SaaS for training. Runs a university's training cycle: cohorts, certificates, training-gap surveys and evaluation, for online, self-paced and in-person courses." width="330"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/w-crm-m.svg"><img src="assets/w-crm-m.svg" alt="University CRM: CRM and support desk. A single channel between every college and center and the people they serve: support tickets, custom forms, a knowledge base and a chatbot." width="330"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/w-kau-m.svg"><img src="assets/w-kau-m.svg" alt="University operations: Institutional systems. Systems behind daily academic work: summer training, graduation projects, regional exams, technical support and a WhatsApp bot." width="330"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/w-erp-m.svg"><img src="assets/w-erp-m.svg" alt="Group ERP: Enterprise resource planning. An integrated system for a group of companies: accounting, administration, training, human resources, supply and sales." width="330"></picture>
 </div>
 
 <a id="skills"></a>
