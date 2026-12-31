@@ -99,8 +99,6 @@
 
 <div align="center">
 
-Have a process an AI agent could run? Let's talk.
-
 <a href="https://www.linkedin.com/in/hamed-a-870968125/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" width="180"></a>
 <a href="https://orcid.org/0009-0002-0849-807X"><img src="assets/btn-orcid.svg" alt="ORCID" width="180"></a>
 
