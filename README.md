@@ -10,7 +10,7 @@
 <a href="#courses"><img src="assets/nav-courses.svg" alt="Courses" width="112"></a>
 <a href="#contact"><img src="assets/nav-contact.svg" alt="Contact" width="112"></a>
 
-<picture><source media="(max-width: 1100px)" srcset="assets/stats-m.svg"><img src="assets/stats.svg" alt="20+ years of experience, 20+ enterprise systems, 20+ websites, 5 published papers" width="100%"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/stats-m.svg"><source media="(max-width: 1100px)" srcset="assets/stats-t.svg"><img src="assets/stats.svg" alt="20+ years of experience, 20+ enterprise systems, 20+ websites, 5 published papers" width="100%"></picture>
 
 <picture><source media="(max-width: 1100px)" srcset="assets/f-laravel-m.svg"><img src="assets/f-laravel-m.svg" alt="Laravel development: Where most of my systems live: modular applications, multi-tenant SaaS, REST APIs, tests and CI." width="330"></picture>
 <picture><source media="(max-width: 1100px)" srcset="assets/f-ai-m.svg"><img src="assets/f-ai-m.svg" alt="AI development: Agents and bots inside production systems: LLM API integration, prompt engineering and governance." width="330"></picture>
