@@ -99,6 +99,7 @@
 
 <div align="center">
 
+<a href="mailto:hamedalfahad@gmail.com"><img src="assets/btn-email.svg" alt="Email hamedalfahad@gmail.com" width="300"></a>
 <a href="https://www.linkedin.com/in/hamed-a-870968125/"><img src="assets/btn-linkedin.svg" alt="LinkedIn" width="180"></a>
 <a href="https://orcid.org/0009-0002-0849-807X"><img src="assets/btn-orcid.svg" alt="ORCID" width="180"></a>
 
